@@ -1,5 +1,5 @@
 
-![GitHub Banner](github-banner.png)
+![GitHub Banner](./github-banner.png)
 
 ## Hi! I'm Jahnavi J!
 
